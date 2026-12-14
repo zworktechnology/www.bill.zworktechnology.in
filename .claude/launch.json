@@ -1,0 +1,24 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "laravel",
+      "runtimeExecutable": "php",
+      "runtimeArgs": [
+        "artisan",
+        "serve",
+        "--port=8000"
+      ],
+      "port": 8000
+    },
+    {
+      "name": "preview-log",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "cd public && WHATSAPP_DRIVER=log MAIL_MAILER=log exec php -S 127.0.0.1:8002 ../vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php"
+      ],
+      "port": 8002
+    }
+  ]
+}
